@@ -4,6 +4,7 @@
 ## LLM / AI MODEL :
 
 ***LLM (Large Language Models)*** is an AI model or known as brain of an Artificial intelligence, we can say a large code use to understand human language,(already pre-trained) understand users given DATA, able to give/take decisions and generate response for human. Initially it's a Chatbot. which can only communicate with humans.
+- you can find the research paper or base paper for LLM in this directory.
 
 Simply brain of AI :- (LLM)/AI models are trained on large amount of text(DATA) to understand and generate human like response.
 
